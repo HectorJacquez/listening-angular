@@ -27,5 +27,10 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/playlist-builder/playlist-builder').then((m) => m.PlaylistBuilder),
   },
+  {
+    path: 'wrapped',
+    title: 'Wrapped',
+    loadComponent: () => import('./pages/wrapped/wrapped').then((m) => m.Wrapped),
+  },
   { path: '**', redirectTo: '' },
 ];
